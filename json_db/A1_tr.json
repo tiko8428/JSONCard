@@ -416,7 +416,7 @@
   "35": {
     "cardNumber": "35",
     "field1": "yemek yemek",
-    "field2": "(yer - yedi - yemiş)",
+    "field2": "(şimdiki zaman: isst; geçmiş zaman: aß; geçmiş zaman ortacı: gegessen)",
     "field3": "yemek",
     "field4": "",
     "field5": "",
@@ -452,7 +452,7 @@
   "38": {
     "cardNumber": "38",
     "field1": "içmek",
-    "field2": "(içer - içti - içmiş)",
+    "field2": "(şimdiki zaman: trinkt; geçmiş zaman: trank; geçmiş zaman ortacı: getrunken)",
     "field3": "",
     "field4": "",
     "field5": "",
@@ -779,7 +779,7 @@
   "65": {
     "cardNumber": "65",
     "field1": "kalkmak",
-    "field2": "(kalkar - kalktı - kalkmış)",
+    "field2": "(şimdiki zaman: steht auf; geçmiş zaman: stand auf; geçmiş zaman ortacı: aufgestanden)",
     "field3": "",
     "field4": "",
     "field5": "",
@@ -913,7 +913,7 @@
   "76": {
     "cardNumber": "76",
     "field1": "uyumak",
-    "field2": "(uyur - uyudu - uyumuş)",
+    "field2": "(şimdiki zaman: schläft; geçmiş zaman: schlief; geçmiş zaman ortacı: geschlafen)",
     "field3": "",
     "field4": "",
     "field5": "",
@@ -937,7 +937,7 @@
   "78": {
     "cardNumber": "78",
     "field1": "yıkamak",
-    "field2": "(yıkar - yıkadı - yıkamış)",
+    "field2": "(şimdiki zaman: wäscht; geçmiş zaman: wusch; geçmiş zaman ortacı: gewaschen)",
     "field3": "yıkanmak",
     "field4": "",
     "field5": "çamaşır makinesi",
@@ -1047,7 +1047,7 @@
   "87": {
     "cardNumber": "87",
     "field1": "kapatmak",
-    "field2": "(kapatır - kapattı - kapanmış)",
+    "field2": "(şimdiki zaman: schließt; geçmiş zaman: schloss; geçmiş zaman ortacı: geschlossen)",
     "field3": "kapalı",
     "field4": "",
     "field5": "",
@@ -1371,7 +1371,7 @@
   },
   "114": {
     "cardNumber": "114",
-    "field1": "o (cansız)",
+    "field1": "o (nötr)",
     "field2": "",
     "field3": "",
     "field4": "",
@@ -1467,8 +1467,8 @@
   },
   "122": {
     "cardNumber": "122",
-    "field1": "olmak (ist-war-gewesen)",
-    "field2": "",
+    "field1": "olmak",
+    "field2": "(şimdiki zaman: ist; geçmiş zaman: war; geçmiş zaman ortacı: gewesen)",
     "field3": "",
     "field4": "",
     "field5": "",
@@ -1479,8 +1479,8 @@
   },
   "123": {
     "cardNumber": "123",
-    "field1": "siz / onlar",
-    "field2": "",
+    "field1": "siz (resmî)",
+    "field2": "onlar",
     "field3": "",
     "field4": "",
     "field5": "",
@@ -1720,7 +1720,7 @@
   "143": {
     "cardNumber": "143",
     "field1": "giysi",
-    "field2": "giysiler",
+    "field2": "",
     "field3": "",
     "field4": "",
     "field5": "",
@@ -1749,7 +1749,7 @@
     "field4": "",
     "field5": "",
     "field6": "",
-    "field7": "Bu ceket çok büyük.",
+    "field7": "Bu palto fazla büyük.",
     "field8": "Boyunuz kaç?",
     "category": "Görünüş"
   },
@@ -1803,8 +1803,8 @@
   },
   "150": {
     "cardNumber": "150",
-    "field1": "giymek (giyer-giydi-giydi)",
-    "field2": "",
+    "field1": "giymek",
+    "field2": "(şimdiki zaman: trägt; geçmiş zaman: trug; geçmiş zaman ortacı: getragen)",
     "field3": "",
     "field4": "",
     "field5": "",
@@ -1986,7 +1986,7 @@
     "cardNumber": "165",
     "field1": "kulak",
     "field2": "kulaklar",
-    "field3": "büyük/küçük kulaklar",
+    "field3": "",
     "field4": "",
     "field5": "",
     "field6": "",
@@ -2105,8 +2105,8 @@
   },
   "175": {
     "cardNumber": "175",
-    "field1": "yardım etmek (yardım eder-yardım etti-yardım etti)",
-    "field2": "",
+    "field1": "yardım etmek",
+    "field2": "(şimdiki zaman: hilft; geçmiş zaman: half; geçmiş zaman ortacı: geholfen)",
     "field3": "yardım",
     "field4": "",
     "field5": "",
@@ -2141,8 +2141,8 @@
   },
   "178": {
     "cardNumber": "178",
-    "field1": "görmek (görür-gördü-görmüş)",
-    "field2": "",
+    "field1": "görmek",
+    "field2": "(şimdiki zaman: sieht; geçmiş zaman: sah; geçmiş zaman ortacı: gesehen)",
     "field3": "",
     "field4": "",
     "field5": "",
@@ -2684,7 +2684,7 @@
   "223": {
     "cardNumber": "223",
     "field1": "okumak",
-    "field2": "(okur - okudu - okumuş)",
+    "field2": "(şimdiki zaman: liest; geçmiş zaman: las; geçmiş zaman ortacı: gelesen)",
     "field3": "",
     "field4": "",
     "field5": "",
@@ -2720,7 +2720,7 @@
   "226": {
     "cardNumber": "226",
     "field1": "yazmak",
-    "field2": "(yazar - yazdı - yazmış)",
+    "field2": "(şimdiki zaman: schreibt; geçmiş zaman: schrieb; geçmiş zaman ortacı: geschrieben)",
     "field3": "",
     "field4": "",
     "field5": "",
@@ -2768,7 +2768,7 @@
   "230": {
     "cardNumber": "230",
     "field1": "unutmak",
-    "field2": "(unutur - unuttu - unutmuş)",
+    "field2": "(şimdiki zaman: vergisst; geçmiş zaman: vergaß; geçmiş zaman ortacı: vergessen)",
     "field3": "",
     "field4": "",
     "field5": "",
@@ -2804,7 +2804,7 @@
   "233": {
     "cardNumber": "233",
     "field1": "bilmek",
-    "field2": "(bilir - bildi - bilmiş)",
+    "field2": "(şimdiki zaman: weiß; geçmiş zaman: wusste; geçmiş zaman ortacı: gewusst)",
     "field3": "",
     "field4": "",
     "field5": "",
@@ -3047,7 +3047,7 @@
   "253": {
     "cardNumber": "253",
     "field1": "şarkı söylemek",
-    "field2": "(söyler - söyledi - söylemiş)",
+    "field2": "(şimdiki zaman: singt; geçmiş zaman: sang; geçmiş zaman ortacı: gesungen)",
     "field3": "",
     "field4": "",
     "field5": "",
@@ -4010,7 +4010,7 @@
   "333": {
     "cardNumber": "333",
     "field1": "bulmak",
-    "field2": "(bulur-buldu-bulmuş)",
+    "field2": "(şimdiki zaman: findet; geçmiş zaman: fand; geçmiş zaman ortacı: gefunden)",
     "field3": "",
     "field4": "",
     "field5": "",
@@ -4046,7 +4046,7 @@
   "336": {
     "cardNumber": "336",
     "field1": "kaybetmek",
-    "field2": "(kaybeder-kaybetti-kaybetmiş)",
+    "field2": "(şimdiki zaman: verliert; geçmiş zaman: verlor; geçmiş zaman ortacı: verloren)",
     "field3": "",
     "field4": "",
     "field5": "",
@@ -4443,7 +4443,7 @@
   "369": {
     "cardNumber": "369",
     "field1": "yüzmek",
-    "field2": "(yüzer-yüzdü-yüzmüş)",
+    "field2": "(şimdiki zaman: schwimmt; geçmiş zaman: schwamm; geçmiş zaman ortacı: geschwommen)",
     "field3": "yüzme havuzu",
     "field4": "yüzme havuzları",
     "field5": "",
@@ -4672,7 +4672,7 @@
   "388": {
     "cardNumber": "388",
     "field1": "almak",
-    "field2": "(alır-aldı-alınmış)",
+    "field2": "(şimdiki zaman: nimmt; geçmiş zaman: nahm; geçmiş zaman ortacı: genommen)",
     "field3": "",
     "field4": "",
     "field5": "",
@@ -4780,7 +4780,7 @@
   "397": {
     "cardNumber": "397",
     "field1": "konuşmak",
-    "field2": "(konuşur-konuştu-konuşmuş)",
+    "field2": "(şimdiki zaman: spricht; geçmiş zaman: sprach; geçmiş zaman ortacı: gesprochen)",
     "field3": "dil",
     "field4": "diller",
     "field5": "ana dil",
@@ -4793,7 +4793,7 @@
   "398": {
     "cardNumber": "398",
     "field1": "geçirmek",
-    "field2": "(geçirir-geçirdi-geçirilmiş)",
+    "field2": "(şimdiki zaman: verbringt; geçmiş zaman: verbrachte; geçmiş zaman ortacı: verbracht)",
     "field3": "",
     "field4": "",
     "field5": "",
@@ -4865,7 +4865,7 @@
   "404": {
     "cardNumber": "404",
     "field1": "gitmek",
-    "field2": "",
+    "field2": "(şimdiki zaman: geht; geçmiş zaman: ging; geçmiş zaman ortacı: gegangen)",
     "field3": "",
     "field4": "",
     "field5": "",
@@ -4901,7 +4901,7 @@
   "407": {
     "cardNumber": "407",
     "field1": "gelmek",
-    "field2": "",
+    "field2": "(şimdiki zaman: kommt; geçmiş zaman: kam; geçmiş zaman ortacı: gekommen)",
     "field3": "",
     "field4": "",
     "field5": "",
@@ -4913,7 +4913,7 @@
   "408": {
     "cardNumber": "408",
     "field1": "durmak (yatay)",
-    "field2": "",
+    "field2": "(şimdiki zaman: liegt; geçmiş zaman: lag; geçmiş zaman ortacı: gelegen)",
     "field3": "",
     "field4": "",
     "field5": "",
@@ -4949,7 +4949,7 @@
   "411": {
     "cardNumber": "411",
     "field1": "oturmak",
-    "field2": "(Otur oturmuş oturdu)",
+    "field2": "(şimdiki zaman: sitzt; geçmiş zaman: saß; geçmiş zaman ortacı: gesessen)",
     "field3": "",
     "field4": "",
     "field5": "",
@@ -5094,7 +5094,7 @@
   "423": {
     "cardNumber": "423",
     "field1": "sürmek",
-    "field2": "",
+    "field2": "(şimdiki zaman: fährt; geçmiş zaman: fuhr; geçmiş zaman ortacı: gefahren)",
     "field3": "sürücü",
     "field4": "sürücüler",
     "field5": "",
@@ -5106,7 +5106,7 @@
   "424": {
     "cardNumber": "424",
     "field1": "uçmak",
-    "field2": "",
+    "field2": "(şimdiki zaman: fliegt; geçmiş zaman: flog; geçmiş zaman ortacı: geflogen)",
     "field3": "",
     "field4": "",
     "field5": "",
@@ -5313,7 +5313,7 @@
   "441": {
     "cardNumber": "441",
     "field1": "büyümek",
-    "field2": "",
+    "field2": "(şimdiki zaman: wächst; geçmiş zaman: wuchs; geçmiş zaman ortacı: gewachsen)",
     "field3": "",
     "field4": "",
     "field5": "",
@@ -5361,7 +5361,7 @@
   "445": {
     "cardNumber": "445",
     "field1": "rica etmek",
-    "field2": "",
+    "field2": "(şimdiki zaman: bittet; geçmiş zaman: bat; geçmiş zaman ortacı: gebeten)",
     "field3": "Lütfen!",
     "field4": "",
     "field5": "",
@@ -5435,7 +5435,7 @@
     "cardNumber": "451",
     "field1": "İyi akşamlar!",
     "field2": "",
-    "field3": "Akşam!",
+    "field3": "İyi akşamlar!",
     "field4": "",
     "field5": "",
     "field6": "",
@@ -5447,7 +5447,7 @@
     "cardNumber": "452",
     "field1": "Günaydın!",
     "field2": "",
-    "field3": "Sabah!",
+    "field3": "Günaydın!",
     "field4": "",
     "field5": "",
     "field6": "",
@@ -5483,7 +5483,7 @@
   "455": {
     "cardNumber": "455",
     "field1": "adlandırılmak",
-    "field2": "",
+    "field2": "(şimdiki zaman: heißt; geçmiş zaman: hieß; geçmiş zaman ortacı: geheißen)",
     "field3": "",
     "field4": "",
     "field5": "",
@@ -5592,7 +5592,7 @@
   "464": {
     "cardNumber": "464",
     "field1": "konuşmak",
-    "field2": "",
+    "field2": "(şimdiki zaman: spricht; geçmiş zaman: sprach; geçmiş zaman ortacı: gesprochen)",
     "field3": "",
     "field4": "",
     "field5": "",
@@ -5670,7 +5670,7 @@
     "field4": "",
     "field5": "",
     "field6": "",
-    "field7": "İnternetteyim.",
+    "field7": "İnternette.",
     "field8": "",
     "category": "Medya"
   },
@@ -5811,7 +5811,7 @@
   "482": {
     "cardNumber": "482",
     "field1": "tarih",
-    "field2": "veriler",
+    "field2": "tarihler",
     "field3": "doğum tarihi",
     "field4": "",
     "field5": "",
@@ -5903,7 +5903,7 @@
     "field5": "",
     "field6": "",
     "field7": "Bu doğru mu?",
-    "field8": "Bu formül doğru.",
+    "field8": "Bu form doğru.",
     "category": "İş"
   },
   "490": {
@@ -5994,13 +5994,13 @@
   "497": {
     "cardNumber": "497",
     "field1": "sahip olmak",
-    "field2": "",
+    "field2": "(şimdiki zaman: hat; geçmiş zaman: hatte; geçmiş zaman ortacı: gehabt)",
     "field3": "",
     "field4": "",
     "field5": "",
     "field6": "",
     "field7": "Param yok.",
-    "field8": "Çok paran var.",
+    "field8": "Çok paranız var.",
     "category": "İşletme"
   },
   "498": {
